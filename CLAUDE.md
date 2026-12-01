@@ -17,6 +17,7 @@ Mobile-first, no build step, no dependencies.
 - assets/web/: resized, compressed JPEGs that the pages actually use. When adding an image, put a compressed copy here (about 1200px wide, around 80% JPEG quality) rather than linking the original
 - Header/footer markup is duplicated in each page (no build step); change it in every page
 - Bracketed text like `[Role]` marks placeholder copy
+- Link previews: each page has Open Graph/Twitter meta tags (absolute https://lint.house URLs) and a 1200x630 image in assets/og/. Copy the block into new pages
 
 ## Design notes
 - Matches an original mobile mockup: stacked logo, menu icon (inline links at 800px+), full-bleed hero with a purple gradient, ruled "Latest" heading, thumbnail-left article cards
