@@ -19,14 +19,13 @@ Mobile-first, no build step, no dependencies.
 - Bracketed text like `[Role]` marks placeholder copy
 
 ## Design notes
-- Matches an original mobile mockup: stacked logo, search and menu icons, full-bleed hero with a purple gradient, ruled "Latest" heading, thumbnail-left article cards
+- Matches an original mobile mockup: stacked logo, menu icon (inline links at 800px+), full-bleed hero with a purple gradient, ruled "Latest" heading, thumbnail-left article cards
 - Sans-serif headings (Helvetica Neue), serif body blurbs (Garamond)
 - Cards become a two-column grid at 800px and up
 
 ## Open items
 - Fill in bracketed placeholder copy
 - Add pages for the rest of Vol. 1's contents (copy a-real-licking.html); Tony Hamilton's portrait is a placeholder
-- Search button is not wired up yet
 - FormSubmit: confirm linthousemag@gmail.com via the first test submission, then replace the address in the form action with the random-string alias FormSubmit emails
 - favicon.svg (~8.6MB) is not referenced by any page; regenerate a small one if an SVG favicon is wanted
 
