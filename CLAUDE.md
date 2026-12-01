@@ -1,0 +1,38 @@
+# Lint House
+
+Static website for Lint House, an independent magazine and publishing house.
+Mobile-first, no build step, no dependencies.
+
+## Files
+- index.html: home (hero, latest issue feature, "Latest" cards)
+- publications.html: list of all issues, newest first
+- hoarder-house.html: Vol. 1 publication page (cover, details, contents)
+- a-real-licking.html: story page (art, full text, author bio with placeholder portrait); template for future article pages
+- about.html: about copy, masthead, contact
+- submit.html: guidelines and submission form. The form posts to FormSubmit (formsubmit.co), which emails each submission and its attachment (10MB total) to linthousemag@gmail.com, then redirects back to submit.html?sent=1
+- site.js: mobile menu toggle; submission form subject line, size check, redirect and thank-you message. Bump the ?v= number in submit.html when changing it
+- styles.css: all styling, including light/dark mode via CSS variables
+- hero.jpg: hero background image
+- assets/: favicons, web manifest and full-size originals. Unused originals are listed in .gitignore, so they stay local and are not published
+- assets/web/: resized, compressed JPEGs that the pages actually use. When adding an image, put a compressed copy here (about 1200px wide, around 80% JPEG quality) rather than linking the original
+- Header/footer markup is duplicated in each page (no build step); change it in every page
+- Bracketed text like `[Role]` marks placeholder copy
+
+## Design notes
+- Matches an original mobile mockup: stacked logo, search and menu icons, full-bleed hero with a purple gradient, ruled "Latest" heading, thumbnail-left article cards
+- Sans-serif headings (Helvetica Neue), serif body blurbs (Garamond)
+- Cards become a two-column grid at 800px and up
+
+## Open items
+- Fill in bracketed placeholder copy
+- Add pages for the rest of Vol. 1's contents (copy a-real-licking.html); Tony Hamilton's portrait is a placeholder
+- Search button is not wired up yet
+- FormSubmit: confirm linthousemag@gmail.com via the first test submission, then replace the address in the form action with the random-string alias FormSubmit emails
+- favicon.svg (~8.6MB) is not referenced by any page; regenerate a small one if an SVG favicon is wanted
+
+## Hosting
+- GitHub Pages serves the main branch at https://lint.house (set by the CNAME file). .nojekyll turns off Jekyll processing
+- Pushing to main republishes the site within a few minutes
+
+## Preview
+Run `python -m http.server 8000` in this folder (on Windows `python3` is the Store stub) and open http://localhost:8000

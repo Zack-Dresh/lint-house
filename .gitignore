@@ -1,0 +1,18 @@
+# Local tooling (not part of the site)
+.claude/
+.remember/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Full-size originals: kept on disk, not published. The site uses the
+# compressed copies in assets/web/ instead.
+assets/areallicking.png
+assets/areallicking_hero.png
+assets/linthouse_site_hero.png
+assets/linthouse_vol1_cover.png
+assets/favicon.svg
+assets/cortez pic.jpeg
+assets/zack pic.JPEG
