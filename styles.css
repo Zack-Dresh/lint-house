@@ -105,6 +105,26 @@ header.open .nav{display:flex;flex-direction:column;position:absolute;left:0;rig
 .issue h2{font-size:clamp(30px,4vw,40px);line-height:.98;letter-spacing:-.035em;font-weight:600;margin-bottom:12px}
 .issue p{font-size:21px;line-height:1.25;margin-bottom:14px}
 
+/* All works gallery: a horizontal row that scrolls/swipes left to right.
+   The row is full-bleed but its first card lines up with the page margin. */
+.sec-row{display:flex;align-items:center;gap:20px;margin-bottom:40px}
+.sec-row .sec{flex:1;margin-bottom:0}
+.gallery-nav{display:flex;gap:10px}
+.gallery-nav[hidden]{display:none}
+.gallery-btn{width:44px;height:44px;border:1px solid var(--rule);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+.gallery-btn:disabled{opacity:.3;cursor:default}
+.gallery{--edge:max(20px,calc((100% - 1180px)/2 + 20px));
+  display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--edge);
+  padding:0 var(--edge) 12px;scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
+.gallery:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.work{flex:0 0 min(78vw,340px);scroll-snap-align:start}
+.work-img{display:block;aspect-ratio:1000/636;overflow:hidden;margin-bottom:16px}
+.work-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.work-img:hover img{transform:scale(1.03)}
+.work h3{font-size:clamp(26px,3.4vw,32px);line-height:1;letter-spacing:-.03em;font-weight:600;margin-bottom:8px}
+.work p{font-size:20px;color:var(--muted)}
+@media(min-width:800px){.gallery{--edge:max(40px,calc((100% - 1180px)/2 + 40px));gap:36px}}
+
 /* Publication page */
 .meta{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin-bottom:32px;max-width:28em}
 .meta dt{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}

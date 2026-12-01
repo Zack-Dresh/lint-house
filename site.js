@@ -8,6 +8,30 @@ if (menuBtn) {
   });
 }
 
+// "All works" gallery (publications.html): arrow buttons scroll one card at a time.
+// The arrows only appear when there are more works than fit on screen.
+document.querySelectorAll('.gallery').forEach((gallery) => {
+  const nav = gallery.closest('section').querySelector('.gallery-nav');
+  if (!nav) return;
+  const [prev, next] = nav.querySelectorAll('.gallery-btn');
+  const update = () => {
+    const max = gallery.scrollWidth - gallery.clientWidth;
+    nav.hidden = max <= 1;
+    prev.disabled = gallery.scrollLeft <= 1;
+    next.disabled = gallery.scrollLeft >= max - 1;
+  };
+  nav.querySelectorAll('.gallery-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const card = gallery.querySelector('.work');
+      const step = card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(gallery).columnGap || 0) : gallery.clientWidth;
+      gallery.scrollBy({ left: step * Number(btn.dataset.dir), behavior: 'smooth' });
+    });
+  });
+  gallery.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+});
+
 // Submission form (submit.html). The form posts to FormSubmit, which emails it
 // with the attached file. This script only adds a descriptive subject line,
 // sends visitors back here afterwards, and checks the 10MB size limit.
