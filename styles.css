@@ -189,3 +189,4 @@ a.t:hover{text-decoration:underline;text-underline-offset:5px}
 .sent-msg .lede{margin-bottom:12px}
 .sent-msg .form-intro{margin-bottom:0}
 .form-intro{font-size:clamp(19px,2.4vw,22px);line-height:1.4;max-width:640px;margin-bottom:28px}
+.btn.soon{background:none;color:var(--muted);border-color:var(--muted);cursor:default}
