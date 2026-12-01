@@ -5,7 +5,7 @@ Mobile-first, no build step, no dependencies.
 
 ## Files
 - index.html: home (hero, latest issue feature, "Latest" cards)
-- publications.html: list of all issues, newest first, then an "All works" horizontal gallery (one <article class="work"> per piece; arrows appear when they overflow)
+- publications.html: "All works" horizontal gallery first (one <article class="work"> per piece; arrows appear when they overflow), then all issues, newest first
 - hoarder-house.html: Vol. 1 publication page (cover, details, contents)
 - a-real-licking.html: story page (art, full text, author bio with placeholder portrait); template for future article pages
 - about.html: about copy, masthead, contact
