@@ -79,9 +79,8 @@ if (form) {
     document.getElementById('sent').scrollIntoView();
   }
 
-  // Return here after submitting (needs an absolute URL). Without JS,
-  // FormSubmit shows its own thank-you page instead.
-  form.elements._next.value = location.origin + location.pathname + '?sent=1';
+  // After submitting, FormSubmit returns visitors to the _next address set in submit.html
+  // (the live lint.house page), even when testing from a local copy.
 
   form.addEventListener('submit', (e) => {
     const file = form.elements.attachment.files[0];
