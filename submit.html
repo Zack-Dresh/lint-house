@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="assets/site.webmanifest">
 <link rel="stylesheet" href="styles.css">
-<script src="site.js?v=5" defer></script>
+<script src="site.js?v=6" defer></script>
 </head>
 <body>
 <header>
@@ -68,11 +68,12 @@
         <p class="serif form-intro">We aim to reply within 2 to 8 weeks. <a class="link" href="submit.html">Send another piece</a></p>
       </div>
       <p class="serif form-intro">Your submission is sent straight to the editors. Attach one file, up to 10MB. For art, combine your images into one PDF, or put a link to a folder in the note.</p>
-      <!-- Delivered by FormSubmit (formsubmit.co). After confirming the address, FormSubmit emails a random-string alias;
-           swap it in for the email address in the action URL to hide the address from spam bots. -->
-      <form class="form" id="submit-form" action="https://formsubmit.co/linthousemag@gmail.com" method="POST" enctype="multipart/form-data">
+      <!-- Delivered by FormSubmit (formsubmit.co) to linthousemag@gmail.com. The action uses FormSubmit's
+           random-string alias for that address so it isn't readable from the page. -->
+      <form class="form" id="submit-form" action="https://formsubmit.co/12800416adc2c3b87a3cf4fe6f9fbba6" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value="New Lint House submission">
         <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_autoresponse" value="Thanks for sending your work to Lint House. This is an automatic note to confirm it arrived safely; a copy of what you sent is below. We read everything ourselves and aim to reply within 2 to 8 weeks. Cortez and Zack, Lint House">
         <input type="hidden" name="_next" value="https://lint.house/submit.html?sent=1">
         <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label>Name<input name="name" autocomplete="name" required></label>
@@ -93,13 +94,14 @@
         <button class="btn" type="submit">Submit</button>
         <p class="form-status" role="status" aria-live="polite"></p>
       </form>
+      <p class="form-privacy">Privacy: your submission is delivered to our inbox by <a class="link" href="https://formsubmit.co/">FormSubmit</a>, which keeps a copy for up to 30 days. We use your name, email and work only to consider your submission and reply to you, and we never share them. You’ll get an automatic email confirming we received it. To have your submission deleted, email <a class="link" href="mailto:linthousemag@gmail.com">linthousemag@gmail.com</a>.</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>Lint House</span>
+    <span>© 2026 Lint House</span>
     <nav aria-label="Footer"><a href="publications.html">Publications</a><a href="about.html">About</a><a href="submit.html">Submit</a></nav>
   </div>
 </footer>

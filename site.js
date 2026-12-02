@@ -2,9 +2,15 @@
 const header = document.querySelector('header');
 const menuBtn = header && header.querySelector('.menu-btn');
 if (menuBtn) {
-  menuBtn.addEventListener('click', () => {
-    const open = header.classList.toggle('open');
+  const setOpen = (open) => {
+    header.classList.toggle('open', open);
     menuBtn.setAttribute('aria-expanded', String(open));
+  };
+  menuBtn.addEventListener('click', () => setOpen(!header.classList.contains('open')));
+  // Close the menu when a link in it is tapped, or when Escape is pressed.
+  header.querySelectorAll('.nav a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && header.classList.contains('open')) { setOpen(false); menuBtn.focus(); }
   });
 }
 
