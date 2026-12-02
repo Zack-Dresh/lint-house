@@ -11,7 +11,7 @@ Mobile-first, no build step, no dependencies.
 - a-real-licking.html: story page (art, full text, author bio and portrait); template for future article pages
 - about.html: about copy, "People" (editors), contact
 - submit.html: guidelines and submission form. The form posts to FormSubmit (formsubmit.co), which emails each submission and its attachment (10MB total) to linthousemag@gmail.com, then redirects back to submit.html?sent=1. The form action uses FormSubmit's random-string alias, not the raw address; _autoresponse sends submitters a confirmation (needs reCAPTCHA left on)
-- site.js: mobile menu toggle; submission form subject line, size check, redirect and thank-you message. Bump the ?v= number on every page when changing it
+- site.js: mobile menu toggle; newsletter signup posts into a hidden iframe and shows an inline thank-you; submission form subject line, size check, redirect and thank-you message. Bump the ?v= number on every page when changing it
 - styles.css: all styling, including light/dark mode via CSS variables
 - hero.jpg: hero background image
 - assets/: favicons, web manifest and full-size originals. Unused originals are listed in .gitignore, so they stay local and are not published

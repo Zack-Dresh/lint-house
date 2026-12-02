@@ -14,6 +14,33 @@ if (menuBtn) {
   });
 }
 
+// Newsletter signup (Buttondown). Without JS the form opens Buttondown's page in a new tab.
+// With JS it posts into a hidden iframe instead, so the visitor stays on the page, and the
+// form is replaced by a "check your inbox" message. Buttondown sends the confirmation email.
+document.querySelectorAll('.signup-form').forEach((form, i) => {
+  const frame = document.createElement('iframe');
+  frame.name = `signup-frame-${i}`;
+  frame.title = 'Newsletter signup';
+  frame.hidden = true;
+  document.body.append(frame);
+
+  form.addEventListener('submit', () => {
+    form.target = frame.name;
+    const btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    btn.textContent = 'Signing up…';
+    const done = () => {
+      const msg = document.createElement('p');
+      msg.className = 'signup-done';
+      msg.setAttribute('role', 'status');
+      msg.textContent = 'Thanks! Check your inbox for an email to confirm your signup.';
+      form.replaceWith(msg);
+    };
+    frame.addEventListener('load', done, { once: true });
+    setTimeout(() => { if (form.isConnected) done(); }, 8000); // in case the response is slow
+  });
+});
+
 // "All works" gallery (publications.html): arrow buttons scroll one card at a time.
 // The arrows only appear when there are more works than fit on screen.
 document.querySelectorAll('.gallery').forEach((gallery) => {
