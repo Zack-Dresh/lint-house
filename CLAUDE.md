@@ -5,10 +5,10 @@ Mobile-first, no build step, no dependencies.
 
 ## Files
 - index.html: home (hero, "Latest" cards, latest issue feature, then newsletter signup)
-- Newsletter: Buttondown (buttondown.com/linthouse). Signup forms post to https://buttondown.com/api/emails/embed-subscribe/linthouse with a hidden tag per page (website-home, website-vol1); double opt-in is on
+- Newsletter: Buttondown (buttondown.com/linthouse). Signup forms post to https://buttondown.com/api/emails/embed-subscribe/linthouse with a hidden tag per page (website-home, website-vol1); keep double opt-in on in Buttondown
 - publications.html: "All works" horizontal gallery first (one <article class="work"> per piece; arrows appear when they overflow), then all issues, newest first
 - hoarder-house.html: Vol. 1 publication page (cover, details, contents)
-- a-real-licking.html: story page (art, full text, author bio with placeholder portrait); template for future article pages
+- a-real-licking.html: story page (art, full text, author bio and portrait); template for future article pages
 - about.html: about copy, "People" (editors), contact
 - submit.html: guidelines and submission form. The form posts to FormSubmit (formsubmit.co), which emails each submission and its attachment (10MB total) to linthousemag@gmail.com, then redirects back to submit.html?sent=1. The form action uses FormSubmit's random-string alias, not the raw address; _autoresponse sends submitters a confirmation (needs reCAPTCHA left on)
 - site.js: mobile menu toggle; submission form subject line, size check, redirect and thank-you message. Bump the ?v= number on every page when changing it
