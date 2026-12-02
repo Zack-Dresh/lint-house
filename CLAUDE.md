@@ -4,7 +4,8 @@ Static website for Lint House, an independent magazine and publishing house.
 Mobile-first, no build step, no dependencies.
 
 ## Files
-- index.html: home (hero, "Latest" cards, then latest issue feature)
+- index.html: home (hero, "Latest" cards, latest issue feature, then newsletter signup)
+- Newsletter: Buttondown (buttondown.com/linthouse). Signup forms post to https://buttondown.com/api/emails/embed-subscribe/linthouse with a hidden tag per page (website-home, website-vol1); double opt-in is on
 - publications.html: "All works" horizontal gallery first (one <article class="work"> per piece; arrows appear when they overflow), then all issues, newest first
 - hoarder-house.html: Vol. 1 publication page (cover, details, contents)
 - a-real-licking.html: story page (art, full text, author bio with placeholder portrait); template for future article pages
