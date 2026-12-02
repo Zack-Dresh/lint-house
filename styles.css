@@ -211,5 +211,8 @@ a.t:hover{text-decoration:underline;text-underline-offset:5px}
 .signup-compact .signup-title{font-size:22px;margin-bottom:14px}
 .block.newsletter{padding:16px 0 64px}
 .newsletter .signup-compact{margin-top:0}
+.contributor + .signup-compact{margin:56px 0 72px}
+.sent-msg .signup-compact{margin-bottom:24px}
+#newsletter{scroll-margin-top:96px}
 
 .signup-done{font-size:clamp(19px,2.4vw,22px);line-height:1.35;max-width:560px;padding:8px 0}

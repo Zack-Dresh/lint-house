@@ -20,7 +20,7 @@
 <link rel="shortcut icon" href="assets/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="assets/site.webmanifest">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 <script src="site.js?v=8" defer></script>
 <script type="application/ld+json">
 {
@@ -134,6 +134,18 @@
           <p class="serif">Tony Hamilton holds an MFA in creative writing from Stony Brook University, and runs Ground Control Audio Repair in South Philadelphia. His work has appeared or is forthcoming in <i>BULL</i>, <i>Brawl</i>, <i>Cult Magazine</i>, <i>Twyckenham Notes</i>, <i>Poetry South</i>, the <i>Decadent Review</i>, and elsewhere.</p>
         </div>
       </aside>
+
+      <div class="signup signup-compact" id="newsletter">
+        <p class="signup-title">Liked this? Get an email when Vol. 1 is out.</p>
+        <form class="signup-form" action="https://buttondown.com/api/emails/embed-subscribe/linthouse" method="post" target="_blank">
+          <label class="visually-hidden" for="signup-story">Email address</label>
+          <input id="signup-story" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          <input type="hidden" name="embed" value="1">
+          <input type="hidden" name="tag" value="website-story">
+          <button class="btn" type="submit">Sign up</button>
+        </form>
+        <p class="signup-note">We’ll also tell you when pre-orders open and when we publish new work. Unsubscribe anytime.</p>
+      </div>
     </div>
   </article>
 </main>
@@ -141,7 +153,7 @@
 <footer>
   <div class="wrap">
     <span>© 2026 Lint House</span>
-    <nav aria-label="Footer"><a href="publications.html">Publications</a><a href="about.html">About</a><a href="submit.html">Submit</a></nav>
+    <nav aria-label="Footer"><a href="publications.html">Publications</a><a href="about.html">About</a><a href="submit.html">Submit</a><a href="#newsletter">Newsletter</a></nav>
   </div>
 </footer>
 </body>

@@ -20,7 +20,7 @@
 <link rel="shortcut icon" href="assets/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="assets/site.webmanifest">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 <script src="site.js?v=8" defer></script>
 </head>
 <body>
@@ -66,6 +66,17 @@
       <div class="sent-msg" id="sent" hidden>
         <p class="serif lede">Thank you. Your submission is on its way to us.</p>
         <p class="serif form-intro">You’ll get a confirmation email shortly. If you don’t see it, check your spam folder. We aim to reply within 2 to 8 weeks. <a class="link" href="submit.html">Send another piece</a></p>
+        <div class="signup signup-compact" id="newsletter">
+          <p class="signup-title">While you wait, get an email when we publish new work.</p>
+          <form class="signup-form" action="https://buttondown.com/api/emails/embed-subscribe/linthouse" method="post" target="_blank">
+            <label class="visually-hidden" for="signup-submit">Email address</label>
+            <input id="signup-submit" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <input type="hidden" name="embed" value="1">
+            <input type="hidden" name="tag" value="website-submit">
+            <button class="btn" type="submit">Sign up</button>
+          </form>
+          <p class="signup-note">New work, new issues, and open calls. Unsubscribe anytime.</p>
+        </div>
       </div>
       <p class="serif form-intro">Your submission is sent straight to the editors. Attach one file, up to 10MB. For art, combine your images into one PDF, or put a link to a folder in the note.</p>
       <!-- Delivered by FormSubmit (formsubmit.co) to linthousemag@gmail.com. The action uses FormSubmit's
@@ -102,7 +113,7 @@
 <footer>
   <div class="wrap">
     <span>© 2026 Lint House</span>
-    <nav aria-label="Footer"><a href="publications.html">Publications</a><a href="about.html">About</a><a href="submit.html">Submit</a></nav>
+    <nav aria-label="Footer"><a href="publications.html">Publications</a><a href="about.html">About</a><a href="submit.html">Submit</a><a href="index.html#newsletter">Newsletter</a></nav>
   </div>
 </footer>
 </body>
