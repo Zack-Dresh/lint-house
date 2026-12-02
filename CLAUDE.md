@@ -8,7 +8,7 @@ Mobile-first, no build step, no dependencies.
 - publications.html: "All works" horizontal gallery first (one <article class="work"> per piece; arrows appear when they overflow), then all issues, newest first
 - hoarder-house.html: Vol. 1 publication page (cover, details, contents)
 - a-real-licking.html: story page (art, full text, author bio with placeholder portrait); template for future article pages
-- about.html: about copy, masthead, contact
+- about.html: about copy, "People" (editors), contact
 - submit.html: guidelines and submission form. The form posts to FormSubmit (formsubmit.co), which emails each submission and its attachment (10MB total) to linthousemag@gmail.com, then redirects back to submit.html?sent=1
 - site.js: mobile menu toggle; submission form subject line, size check, redirect and thank-you message. Bump the ?v= number on every page when changing it
 - styles.css: all styling, including light/dark mode via CSS variables
