@@ -29,7 +29,7 @@ Mobile-first, no build step, no dependencies.
 
 ## Open items
 - Fill in bracketed placeholder copy
-- Add pages for the rest of Vol. 1's contents (copy a-real-licking.html); Tony Hamilton's portrait is a placeholder
+- Add pages for the rest of Vol. 1's contents (copy a-real-licking.html)
 - FormSubmit: confirm linthousemag@gmail.com via the first test submission, then replace the address in the form action with the random-string alias FormSubmit emails
 - favicon.svg (~8.6MB) is not referenced by any page; regenerate a small one if an SVG favicon is wanted
 
