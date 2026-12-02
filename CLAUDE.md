@@ -17,6 +17,9 @@ Mobile-first, no build step, no dependencies.
 - assets/web/: resized, compressed JPEGs that the pages actually use. When adding an image, put a compressed copy here (about 1200px wide, around 80% JPEG quality) rather than linking the original
 - Header/footer markup is duplicated in each page (no build step); change it in every page
 - Bracketed text like `[Role]` marks placeholder copy
+- 404.html: shown by GitHub Pages for any missing address; uses root-absolute paths (/styles.css) because it can be served at any depth
+- sitemap.xml and robots.txt: add every new page to sitemap.xml
+- Structured data: JSON-LD <script> blocks (schema.org Organization, Periodical, PublicationIssue, ShortStory, Person) in the head of most pages; add one for each new story
 - Link previews: each page has Open Graph/Twitter meta tags (absolute https://lint.house URLs) and a 1200x630 image in assets/og/. Copy the block into new pages
 
 ## Design notes

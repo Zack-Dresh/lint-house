@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /CLAUDE.md
+
+Sitemap: https://lint.house/sitemap.xml

@@ -22,6 +22,46 @@
 <link rel="manifest" href="assets/site.webmanifest">
 <link rel="stylesheet" href="styles.css">
 <script src="site.js?v=5" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://lint.house/#website",
+   "name": "Lint House",
+   "url": "https://lint.house/",
+   "publisher": {
+    "@id": "https://lint.house/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://lint.house/#organization",
+   "name": "Lint House",
+   "url": "https://lint.house/",
+   "logo": "https://lint.house/assets/web-app-manifest-512x512.png",
+   "email": "linthousemag@gmail.com",
+   "description": "An independent magazine and publishing house in Astoria, Queens.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Astoria",
+    "addressRegion": "NY",
+    "addressCountry": "US"
+   }
+  },
+  {
+   "@type": "Periodical",
+   "@id": "https://lint.house/#magazine",
+   "name": "Lint House",
+   "url": "https://lint.house/",
+   "publisher": {
+    "@id": "https://lint.house/#organization"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header>

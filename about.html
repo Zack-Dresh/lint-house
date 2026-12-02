@@ -22,6 +22,55 @@
 <link rel="manifest" href="assets/site.webmanifest">
 <link rel="stylesheet" href="styles.css">
 <script src="site.js?v=5" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "AboutPage",
+   "url": "https://lint.house/about.html",
+   "about": {
+    "@id": "https://lint.house/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://lint.house/#organization",
+   "name": "Lint House",
+   "url": "https://lint.house/",
+   "logo": "https://lint.house/assets/web-app-manifest-512x512.png",
+   "email": "linthousemag@gmail.com",
+   "description": "An independent magazine and publishing house in Astoria, Queens.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Astoria",
+    "addressRegion": "NY",
+    "addressCountry": "US"
+   }
+  },
+  {
+   "@type": "Person",
+   "name": "Cortez",
+   "jobTitle": "Editor",
+   "url": "https://cortez.nyc/",
+   "image": "https://lint.house/assets/web/cortez.jpg",
+   "worksFor": {
+    "@id": "https://lint.house/#organization"
+   }
+  },
+  {
+   "@type": "Person",
+   "name": "Zack",
+   "jobTitle": "Editor",
+   "url": "https://zdresher.com/",
+   "image": "https://lint.house/assets/web/zack.jpg",
+   "worksFor": {
+    "@id": "https://lint.house/#organization"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header>

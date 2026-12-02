@@ -22,6 +22,92 @@
 <link rel="manifest" href="assets/site.webmanifest">
 <link rel="stylesheet" href="styles.css">
 <script src="site.js?v=5" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "url": "https://lint.house/publications.html",
+   "name": "Publications",
+   "hasPart": [
+    {
+     "@id": "https://lint.house/hoarder-house.html#issue"
+    },
+    {
+     "@id": "https://lint.house/a-real-licking.html#work"
+    }
+   ]
+  },
+  {
+   "@type": "PublicationIssue",
+   "@id": "https://lint.house/hoarder-house.html#issue",
+   "issueNumber": "1",
+   "name": "Hoarder House",
+   "url": "https://lint.house/hoarder-house.html",
+   "datePublished": "2027-02-14",
+   "numberOfPages": 120,
+   "image": "https://lint.house/assets/web/vol1-cover.jpg",
+   "description": "An indiscriminating collection of works by those who said yes.",
+   "isPartOf": {
+    "@id": "https://lint.house/#magazine"
+   },
+   "publisher": {
+    "@id": "https://lint.house/#organization"
+   },
+   "hasPart": [
+    {
+     "@id": "https://lint.house/a-real-licking.html#work"
+    }
+   ]
+  },
+  {
+   "@type": "ShortStory",
+   "@id": "https://lint.house/a-real-licking.html#work",
+   "name": "A Real Licking",
+   "headline": "A Real Licking",
+   "url": "https://lint.house/a-real-licking.html",
+   "genre": "Fiction",
+   "inLanguage": "en",
+   "image": "https://lint.house/assets/og/a-real-licking-art.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Tony Hamilton"
+   },
+   "isPartOf": {
+    "@id": "https://lint.house/hoarder-house.html#issue"
+   },
+   "publisher": {
+    "@id": "https://lint.house/#organization"
+   }
+  },
+  {
+   "@type": "Periodical",
+   "@id": "https://lint.house/#magazine",
+   "name": "Lint House",
+   "url": "https://lint.house/",
+   "publisher": {
+    "@id": "https://lint.house/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://lint.house/#organization",
+   "name": "Lint House",
+   "url": "https://lint.house/",
+   "logo": "https://lint.house/assets/web-app-manifest-512x512.png",
+   "email": "linthousemag@gmail.com",
+   "description": "An independent magazine and publishing house in Astoria, Queens.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Astoria",
+    "addressRegion": "NY",
+    "addressCountry": "US"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <header>
