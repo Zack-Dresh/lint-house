@@ -21,3 +21,6 @@ assets/zack pic.JPEG
 
 # Local font comparison page (not part of the site)
 font-test.html
+
+# Print templates (postcards etc.): kept local, not published
+print/

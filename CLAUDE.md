@@ -18,6 +18,7 @@ Mobile-first, no build step, no dependencies.
 - assets/web/: resized, compressed JPEGs that the pages actually use. When adding an image, put a compressed copy here (about 1200px wide, around 80% JPEG quality) rather than linking the original
 - Header/footer markup is duplicated in each page (no build step); change it in every page
 - Bracketed text like `[Role]` marks placeholder copy
+- print/: postcard template (postcard.html, print-ready postcard.pdf, QR code for lint.house). Local only, listed in .gitignore
 - 404.html: shown by GitHub Pages for any missing address; uses root-absolute paths (/styles.css) because it can be served at any depth
 - sitemap.xml and robots.txt: add every new page to sitemap.xml
 - Structured data: JSON-LD <script> blocks (schema.org Organization, Periodical, PublicationIssue, ShortStory, Person) in the head of most pages; add one for each new story
