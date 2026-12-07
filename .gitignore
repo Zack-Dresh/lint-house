@@ -24,3 +24,6 @@ font-test.html
 
 # Print templates (postcards etc.): kept local, not published
 print/
+
+# Planning notes (launch roadmap etc.): kept local, not published
+plans/
