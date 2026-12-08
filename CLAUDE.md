@@ -8,11 +8,11 @@ Mobile-first, no build step, no dependencies.
 - Newsletter: Buttondown (buttondown.com/linthouse). Signup forms post to https://buttondown.com/api/emails/embed-subscribe/linthouse with a hidden tag per page (website-home, website-vol1); keep double opt-in on in Buttondown
 - publications.html: "All works" horizontal gallery first (one <article class="work"> per piece; arrows appear when they overflow), then all issues, newest first
 - hoarder-house.html: Vol. 1 publication page (cover, details, contents)
-- a-real-licking.html: story page (art, full text, author bio and portrait); template for future article pages
+- a-real-licking.html (fiction) and the-murderer.html (non-fiction): story pages (art, full text, author bio and portrait); copy one for future pieces. Each new piece also goes in: the home "Latest" cards, the publications gallery and JSON-LD, the Vol. 1 contents, JSON-LD and "From this issue" banners, 404.html and sitemap.xml
 - about.html: about copy, "People" (editors), contact
 - submit.html: guidelines and submission form. The form posts to FormSubmit (formsubmit.co), which emails each submission and its attachment (10MB total) to linthousemag@gmail.com, then redirects back to submit.html?sent=1. The form action uses FormSubmit's random-string alias, not the raw address; _autoresponse sends submitters a confirmation (needs reCAPTCHA left on)
 - site.js: mobile menu toggle; newsletter signup posts into a hidden iframe and shows an inline thank-you; submission form subject line, size check, redirect and thank-you message. Bump the ?v= number (now 8) on every page when changing it
-- styles.css: all styling, including light/dark mode via CSS variables. Bump its ?v= number (now 2) on every page when changing it
+- styles.css: all styling, including light/dark mode via CSS variables. Bump its ?v= number (now 3) on every page when changing it
 - hero.jpg: hero background image
 - assets/: favicons, web manifest and full-size originals. Unused originals are listed in .gitignore, so they stay local and are not published
 - assets/web/: resized, compressed JPEGs that the pages actually use. When adding an image, put a compressed copy here (about 1200px wide, around 80% JPEG quality) rather than linking the original
@@ -21,7 +21,7 @@ Mobile-first, no build step, no dependencies.
 - print/: postcard template (postcard.html, print-ready postcard.pdf, QR code for lint.house). Local only, listed in .gitignore
 - 404.html: shown by GitHub Pages for any missing address; uses root-absolute paths (/styles.css) because it can be served at any depth
 - sitemap.xml and robots.txt: add every new page to sitemap.xml
-- Structured data: JSON-LD <script> blocks (schema.org Organization, Periodical, PublicationIssue, ShortStory, Person) in the head of most pages; add one for each new story
+- Structured data: JSON-LD <script> blocks (schema.org Organization, Periodical, PublicationIssue, ShortStory for fiction, Article for non-fiction, Person) in the head of most pages; add one for each new piece
 - Link previews: each page has Open Graph/Twitter meta tags (absolute https://lint.house URLs) and a 1200x630 image in assets/og/. Copy the block into new pages
 
 ## Design notes
