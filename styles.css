@@ -46,7 +46,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .sec::after{content:"";flex:1;height:1px;background:var(--rule)}
 .list{display:grid;gap:44px}
 .card{display:grid;grid-template-columns:42% 1fr;gap:22px;align-items:start}
-.thumb{aspect-ratio:1.15/1;overflow:hidden}
+.thumb{display:block;overflow:hidden}
 .thumb svg{width:100%;height:100%;display:block}
 .type{font-size:14px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
 .card h2{font-size:clamp(30px,5.4vw,44px);line-height:.98;letter-spacing:-.035em;font-weight:600;margin-bottom:16px}
@@ -57,7 +57,6 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
   .wrap{padding:0 40px}
   .list{grid-template-columns:1fr 1fr;gap:56px 48px}
   .card{grid-template-columns:1fr;gap:20px}
-  .thumb{aspect-ratio:4/3}
   .hero{height:min(var(--img-h),88vh);background-size:cover;background-position:center}
   .hero::before{background:linear-gradient(to top right,rgba(36,36,64,.8) 0%,rgba(36,36,64,.42) 26%,rgba(36,36,64,0) 46%)}
   .hero .wrap{padding-bottom:64px;padding-top:0}
@@ -90,7 +89,8 @@ header.open .nav{display:flex;flex-direction:column;position:absolute;left:0;rig
 .prose ul{padding-left:1.2em}
 .link{border-bottom:1px solid currentColor}
 .back{display:inline-block;margin-bottom:32px;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
-.thumb img,.cover img,.excerpt-img img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb img{width:100%;height:auto;display:block}
+.cover img,.excerpt-img img{width:100%;height:100%;object-fit:cover;display:block}
 
 /* Issue feature (home + publication page) */
 .feature{display:grid;gap:28px;align-items:start}
