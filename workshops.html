@@ -35,7 +35,6 @@
 .ws-readings{list-style:none;border-top:1px solid var(--rule);max-width:56rem}
 .ws-readings li{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:clamp(20px,2.6vw,24px);line-height:1.3}
 .ws-readings .by{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.ws-readings li.ws-more{display:block;font-style:italic;color:var(--muted)}
 @media(min-width:800px){.ws-readings li{grid-template-columns:1fr 260px;gap:24px;align-items:baseline}}
 .contributor.instructor{max-width:56rem;margin:0;padding-top:0;border-top:0}
 .instructor p+p{margin-top:12px}
@@ -45,7 +44,6 @@
 .ws-sent:target ~ .ws-hide-when-sent{display:none}
 .form .check{display:flex;gap:12px;align-items:center;font:400 18px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:0;text-transform:none}
 .form .check input{width:20px;height:20px;padding:0;accent-color:var(--ink)}
-.form .hint{display:block;font:400 15px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:0;text-transform:none;color:var(--muted)}
 </style>
 <script src="site.js?v=10" defer></script>
 <script type="application/ld+json">
@@ -152,7 +150,7 @@
         <div><dt>When</dt><dd class="serif">Tuesday nights, 7–9:30pm ET, March 2 to May 4, 2027. Ten meetings.</dd></div>
         <div><dt>Where</dt><dd class="serif">On Zoom.</dd></div>
         <div><dt>Cost</dt><dd class="serif">$150. <a class="link" href="mailto:linthousemag@gmail.com?subject=Writing%20Obsession">Email Lint House</a> for low or no cost options, no questions asked.</dd></div>
-        <div><dt>Read first</dt><dd class="serif"><i>The Sluts</i> by Dennis Cooper and <i>Lolita</i> by Vladimir Nabokov.</dd></div>
+        <div><dt>Optional reading</dt><dd class="serif">If you’d like to read ahead: <i>The Sluts</i> by Dennis Cooper and <i>Lolita</i> by Vladimir Nabokov. Not required.</dd></div>
       </dl>
     </div>
   </section>
@@ -187,7 +185,6 @@
         <li><span>Selections from <i>Crush</i></span><span class="by">Richard Siken</span></li>
         <li><span>Selections from <i>Motherhood</i></span><span class="by">Sheila Heti</span></li>
         <li><span>Selections from <i>Times Square Red, Times Square Blue</i></span><span class="by">Samuel R. Delany</span></li>
-        <li class="ws-more">And more…if you dare….</li>
       </ul>
     </div>
   </section>
@@ -231,7 +228,7 @@
         <label>Email<input name="email" type="email" autocomplete="email" required></label>
         <label>What do you write?<textarea name="what_do_you_write" rows="3"></textarea></label>
         <label>Have you taken a writing workshop before?<textarea name="workshops_before" rows="2"></textarea></label>
-        <label>Anything else we should know?<span class="hint">Access needs, questions, anything at all.</span><textarea name="anything_else" rows="3"></textarea></label>
+        <label>Anything else we should know?<textarea name="anything_else" rows="3"></textarea></label>
         <label class="check"><input type="checkbox" name="low_or_no_cost" value="Yes">I’d like a low or no cost spot (no questions asked)</label>
         <button class="btn" type="submit">Sign me up</button>
         <p class="form-status" role="status" aria-live="polite"></p>
