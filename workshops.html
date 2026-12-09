@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Workshops · Lint House</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Unlisted for testing: keeps search engines away. Remove at launch. -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Writing Obsession: a generative 10-week fiction workshop with Cortez, on Zoom. Tuesday nights, March 2 to May 4, 2027.">
+<link rel="canonical" href="https://lint.house/workshops.html">
+<meta property="og:site_name" content="Lint House">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Workshops · Lint House">
+<meta property="og:description" content="Writing Obsession: a generative 10-week fiction workshop with Cortez, on Zoom. Tuesday nights, March 2 to May 4, 2027.">
+<meta property="og:url" content="https://lint.house/workshops.html">
+<meta property="og:image" content="https://lint.house/assets/og/lint-house.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lint House, written in ink over a pattern of repeated lettering">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon-96x96.png" sizes="96x96">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<link rel="stylesheet" href="styles.css?v=6">
+<!-- Workshop page styles. When this page goes live, move these into styles.css and bump its ?v= on every page. -->
+<style>
+.ws-head .title{margin-bottom:14px}
+.ws-head .lede{margin-top:28px}
+.ws-head .actions{margin-top:32px}
+.ws-dates{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));border-top:1px solid var(--rule);border-left:1px solid var(--rule);max-width:56rem}
+.ws-dates li{display:grid;gap:4px;padding:14px 16px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.ws-dates span{font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.ws-dates strong{font-size:20px;font-weight:600;letter-spacing:-.02em}
+.ws-readings{list-style:none;border-top:1px solid var(--rule);max-width:56rem}
+.ws-readings li{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:clamp(20px,2.6vw,24px);line-height:1.3}
+.ws-readings .by{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ws-readings li.ws-more{display:block;font-style:italic;color:var(--muted)}
+@media(min-width:800px){.ws-readings li{grid-template-columns:1fr 260px;gap:24px;align-items:baseline}}
+.contributor.instructor{max-width:56rem;margin:0;padding-top:0;border-top:0}
+.instructor p+p{margin-top:12px}
+#details,#sign-up,#signed-up{scroll-margin-top:96px}
+.ws-sent{display:none}
+.ws-sent:target{display:block}
+.ws-sent:target ~ .ws-hide-when-sent{display:none}
+.form .check{display:flex;gap:12px;align-items:center;font:400 18px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:0;text-transform:none}
+.form .check input{width:20px;height:20px;padding:0;accent-color:var(--ink)}
+.form .hint{display:block;font:400 15px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:0;text-transform:none;color:var(--muted)}
+</style>
+<script src="site.js?v=9" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Course",
+   "@id": "https://lint.house/workshops.html#writing-obsession",
+   "name": "Writing Obsession",
+   "url": "https://lint.house/workshops.html#writing-obsession",
+   "description": "A writing workshop for navel gazers, the obsessive-compulsive and those who love them. In this generative 10-week course, participants will explore the role of obsession in literature and harness obsession in their own fiction.",
+   "provider": {
+    "@id": "https://lint.house/#organization"
+   },
+   "offers": {
+    "@type": "Offer",
+    "category": "Paid",
+    "price": "150",
+    "priceCurrency": "USD"
+   },
+   "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online",
+    "location": {
+     "@type": "VirtualLocation",
+     "name": "Zoom"
+    },
+    "startDate": "2027-03-02",
+    "endDate": "2027-05-04",
+    "courseSchedule": {
+     "@type": "Schedule",
+     "repeatFrequency": "P1W",
+     "repeatCount": 10,
+     "byDay": "https://schema.org/Tuesday",
+     "startTime": "19:00",
+     "endTime": "21:30",
+     "startDate": "2027-03-02",
+     "endDate": "2027-05-04",
+     "scheduleTimezone": "America/New_York"
+    },
+    "instructor": {
+     "@type": "Person",
+     "name": "Cortez",
+     "url": "https://cortez.nyc/",
+     "image": "https://lint.house/assets/web/cortez.jpg"
+    }
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://lint.house/#organization",
+   "name": "Lint House",
+   "url": "https://lint.house/",
+   "logo": "https://lint.house/assets/web-app-manifest-512x512.png",
+   "email": "linthousemag@gmail.com",
+   "description": "An independent magazine and publishing house in Astoria, Queens.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Astoria",
+    "addressRegion": "NY",
+    "addressCountry": "US"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Lint House, home">Lint<br>House</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="publications.html">Publications</a>
+      <a href="workshops.html" aria-current="page">Workshops</a>
+      <a href="about.html">About</a>
+      <a href="submit.html">Submit</a>
+    </nav>
+    <div class="tools">
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 32 32"><path d="M2 8h28M2 16h28M2 24h28"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-head ws-head" id="writing-obsession">
+    <div class="wrap">
+      <div class="type">Workshop · Spring 2027</div>
+      <h1 class="title">Writing Obsession</h1>
+      <p class="byline">With Cortez</p>
+      <p class="serif lede">A writing workshop for navel gazers, the obsessive-compulsive and those who love them. Anticipate reading and writing insatiable creeps, scorned lovers and passionate theists. In this generative 10-week course, participants will explore the role of obsession in literature and harness obsession in their own fiction.</p>
+      <div class="actions">
+        <a class="btn" href="#sign-up">Sign up</a>
+        <a class="btn ghost" href="#details">Details</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="details">
+    <div class="wrap">
+      <div class="sec">Details</div>
+      <dl class="guide">
+        <div><dt>Sign up</dt><dd class="serif">Fill in the <a class="link" href="#sign-up">sign-up form</a> below, or email <a class="link" href="mailto:linthousemag@gmail.com?subject=Writing%20Obsession%20sign-up">linthousemag@gmail.com</a>.</dd></div>
+        <div><dt>When</dt><dd class="serif">Tuesday nights, 7–9:30pm ET, March 2 to May 4, 2027. Ten meetings.</dd></div>
+        <div><dt>Where</dt><dd class="serif">On Zoom.</dd></div>
+        <div><dt>Cost</dt><dd class="serif">$150. <a class="link" href="mailto:linthousemag@gmail.com?subject=Writing%20Obsession">Email Lint House</a> for low or no cost options, no questions asked.</dd></div>
+        <div><dt>Read first</dt><dd class="serif"><i>The Sluts</i> by Dennis Cooper and <i>Lolita</i> by Vladimir Nabokov.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="sec">Meetings</div>
+      <ol class="ws-dates">
+        <li><span>Week 1</span><strong>Tue, March 2</strong></li>
+        <li><span>Week 2</span><strong>Tue, March 9</strong></li>
+        <li><span>Week 3</span><strong>Tue, March 16</strong></li>
+        <li><span>Week 4</span><strong>Tue, March 23</strong></li>
+        <li><span>Week 5</span><strong>Tue, March 30</strong></li>
+        <li><span>Week 6</span><strong>Tue, April 6</strong></li>
+        <li><span>Week 7</span><strong>Tue, April 13</strong></li>
+        <li><span>Week 8</span><strong>Tue, April 20</strong></li>
+        <li><span>Week 9</span><strong>Tue, April 27</strong></li>
+        <li><span>Week 10</span><strong>Tue, May 4</strong></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="sec">Short readings</div>
+      <ul class="ws-readings serif">
+        <li><span>“The Smell of How the World Had Ground Itself onto Somebody Else”</span><span class="by">Garielle Lutz</span></li>
+        <li><span>“Worms Make Heaven”</span><span class="by">Laurie Weeks</span></li>
+        <li><span>“City of Boys”</span><span class="by">Beth Nugent</span></li>
+        <li><span>“Cleavage”</span><span class="by">Sam Ligon</span></li>
+        <li><span>Selections from <i>Waiting for God</i></span><span class="by">Simone Weil</span></li>
+        <li><span>Selections from <i>Crush</i></span><span class="by">Richard Siken</span></li>
+        <li><span>Selections from <i>Motherhood</i></span><span class="by">Sheila Heti</span></li>
+        <li><span>Selections from <i>Times Square Red, Times Square Blue</i></span><span class="by">Samuel R. Delany</span></li>
+        <li class="ws-more">And more…if you dare….</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="sec">Instructor</div>
+      <aside class="contributor instructor" aria-label="About the instructor">
+        <img src="assets/web/cortez.jpg?v=2" loading="lazy" alt="Portrait of Cortez">
+        <div>
+          <div class="type">Cortez</div>
+          <p class="serif">Cortez is a fiction writer and the founding fiction editor of Lint House. Her work has appeared in <i>X-R-A-Y</i>, <i>The Brooklyn Rail</i>, <i>The Southampton Review</i>, <i>Midcult*</i> and others. She earned her MFA from Stony Brook University and is an adjunct professor in the English Department at Borough of Manhattan Community College.</p>
+          <p class="serif"><a class="link" href="https://cortez.nyc/">cortez.nyc</a></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="sign-up">
+    <div class="wrap">
+      <div class="sec">Sign up</div>
+      <!-- Shown after FormSubmit sends visitors back to workshops.html#signed-up; hides the form below. -->
+      <div class="sent-msg ws-sent" id="signed-up" role="status">
+        <p class="serif lede">Thank you. Your sign-up is on its way to us.</p>
+        <p class="serif form-intro">You’ll get a confirmation email shortly. If you don’t see it, check your spam folder. We’ll be in touch soon.</p>
+      </div>
+      <!-- Delivered by FormSubmit (formsubmit.co) to Cortez (brittanycortez00@gmail.com), with a copy
+           to linthousemag@gmail.com (the _cc field).
+           FormSubmit sends her a one-time "activate" email on the first sign-up. Before this page
+           goes live, swap the address below for the random-string alias FormSubmit gives after
+           activation, so her address isn't readable from the page (as submit.html does). -->
+      <form class="form ws-hide-when-sent" id="workshop-form" action="https://formsubmit.co/brittanycortez00@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Workshop sign-up: Writing Obsession">
+        <input type="hidden" name="_cc" value="linthousemag@gmail.com">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_autoresponse" value="Thanks for signing up for Writing Obsession, Cortez’s 10-week fiction workshop with Lint House (Tuesday nights on Zoom, March 2 to May 4, 2027). This is an automatic note to confirm your sign-up arrived; a copy of what you sent is below. We’ll be in touch soon. Cortez and Zack, Lint House">
+        <input type="hidden" name="_next" value="https://lint.house/workshops.html#signed-up">
+        <input type="hidden" name="workshop" value="Writing Obsession (Tuesdays, March 2 to May 4, 2027)">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>What do you write?<textarea name="what_do_you_write" rows="3"></textarea></label>
+        <label>Have you taken a writing workshop before?<textarea name="workshops_before" rows="2"></textarea></label>
+        <label>Anything else we should know?<span class="hint">Access needs, questions, anything at all.</span><textarea name="anything_else" rows="3"></textarea></label>
+        <label class="check"><input type="checkbox" name="low_or_no_cost" value="Yes">I’d like a low or no cost spot (no questions asked)</label>
+        <button class="btn" type="submit">Sign me up</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="form-privacy ws-hide-when-sent">Privacy: your sign-up is delivered to our inbox by <a class="link" href="https://formsubmit.co/">FormSubmit</a>, which keeps a copy for up to 30 days. We use your answers only to run the workshop and to reply to you, and we never share them. To have your sign-up deleted, email <a class="link" href="mailto:linthousemag@gmail.com">linthousemag@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <section class="block newsletter" aria-label="Newsletter">
+    <div class="wrap">
+      <div class="signup signup-compact" id="newsletter">
+        <p class="signup-title">Hear about future workshops</p>
+        <form class="signup-form" action="https://linthouse.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
+          <label class="visually-hidden" for="signup-workshops">Email address</label>
+          <input id="signup-workshops" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          <input type="hidden" name="source" value="embed">
+          <input type="hidden" name="first_url" value="https://lint.house/workshops.html">
+          <input type="hidden" name="current_url" value="https://lint.house/workshops.html">
+          <button class="btn" type="submit">Sign up</button>
+        </form>
+        <p class="signup-note">We’ll also tell you about new work and open calls. Unsubscribe anytime. Sign-ups go through Substack (<a class="link" href="https://linthouse.substack.com/tos" target="_blank" rel="noopener">terms</a>, <a class="link" href="https://linthouse.substack.com/privacy" target="_blank" rel="noopener">privacy</a>).</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Lint House</span>
+    <nav aria-label="Footer"><a href="publications.html">Publications</a><a href="workshops.html">Workshops</a><a href="about.html">About</a><a href="submit.html">Submit</a><a href="#newsletter">Newsletter</a></nav>
+  </div>
+</footer>
+<!-- Workshop sign-up: put the name in the email subject and show that it's sending.
+     When this page goes live, move this into site.js and bump its ?v= on every page. -->
+<script>
+const wsForm = document.getElementById('workshop-form');
+if (wsForm) {
+  wsForm.addEventListener('submit', () => {
+    const name = (wsForm.elements['name'].value || '').trim();
+    wsForm.elements['_subject'].value = `Workshop sign-up: Writing Obsession: ${name}`;
+    wsForm.querySelector('button[type="submit"]').disabled = true;
+    wsForm.querySelector('.form-status').textContent = 'Sending…';
+  });
+  // Coming back with the Back button: let the visitor send again.
+  window.addEventListener('pageshow', () => {
+    wsForm.querySelector('button[type="submit"]').disabled = false;
+    wsForm.querySelector('.form-status').textContent = '';
+  });
+}
+</script>
+</body>
+</html>
