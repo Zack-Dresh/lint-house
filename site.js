@@ -98,3 +98,20 @@ if (form) {
     status.textContent = '';
   });
 }
+
+// Workshop sign-up form (workshops.html): put the name in the email subject and show that
+// it is sending. FormSubmit then returns visitors to workshops.html#signed-up.
+const wsForm = document.getElementById('workshop-form');
+if (wsForm) {
+  wsForm.addEventListener('submit', () => {
+    const name = (wsForm.elements['name'].value || '').trim();
+    wsForm.elements['_subject'].value = `Workshop sign-up: Writing Obsession: ${name}`;
+    wsForm.querySelector('button[type="submit"]').disabled = true;
+    wsForm.querySelector('.form-status').textContent = 'Sending…';
+  });
+  // Coming back with the Back button: let the visitor send again.
+  window.addEventListener('pageshow', () => {
+    wsForm.querySelector('button[type="submit"]').disabled = false;
+    wsForm.querySelector('.form-status').textContent = '';
+  });
+}

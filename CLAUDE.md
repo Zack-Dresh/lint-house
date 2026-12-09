@@ -9,10 +9,11 @@ Mobile-first, no build step, no dependencies.
 - publications.html: "All works" horizontal gallery first (one <article class="work"> per piece; arrows appear when they overflow), then all issues, newest first
 - hoarder-house.html: Vol. 1 publication page (cover, details, contents)
 - a-real-licking.html (fiction) and the-murderer.html (non-fiction): story pages (art, full text, author bio and portrait); copy one for future pieces. Each new piece also goes in: the home "Latest" cards, the publications gallery and JSON-LD, the Vol. 1 contents, JSON-LD and "From this issue" pieces, 404.html and sitemap.xml
+- workshops.html: workshops (art, Writing Obsession details, meeting dates, readings, instructor, sign-up form), also a card in the home "Latest" list. The sign-up form posts to FormSubmit, which emails Cortez with a copy to linthousemag@gmail.com (_cc), then returns to workshops.html#signed-up, where CSS :target shows the thank-you. Once Cortez activates it, swap her address in the form action for FormSubmit's random-string alias
 - about.html: about copy, "People" (editors), contact
 - submit.html: guidelines and submission form. The form posts to FormSubmit (formsubmit.co), which emails each submission and its attachment (10MB total) to linthousemag@gmail.com, then redirects back to submit.html?sent=1. The form action uses FormSubmit's random-string alias, not the raw address; _autoresponse sends submitters a confirmation (needs reCAPTCHA left on)
-- site.js: mobile menu toggle; newsletter signup button shows "Signing up…" while Substack loads; submission form subject line, size check, redirect and thank-you message. Bump the ?v= number (now 10) on every page when changing it
-- styles.css: all styling, including light/dark mode via CSS variables. Bump its ?v= number (now 6) on every page when changing it
+- site.js: mobile menu toggle; newsletter signup button shows "Signing up…" while Substack loads; submission form subject line, size check, redirect and thank-you message; workshop sign-up subject line. Bump the ?v= number (now 11) on every page when changing it
+- styles.css: all styling, including light/dark mode via CSS variables. Bump its ?v= number (now 7) on every page when changing it
 - hero.jpg: hero background image
 - assets/: favicons, web manifest and full-size originals. Unused originals are listed in .gitignore, so they stay local and are not published
 - assets/web/: resized, compressed JPEGs that the pages actually use. When adding an image, put a compressed copy here (about 1200px wide, around 80% JPEG quality) rather than linking the original
