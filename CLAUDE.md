@@ -5,13 +5,13 @@ Mobile-first, no build step, no dependencies.
 
 ## Files
 - index.html: home (hero, "Latest" cards, latest issue feature, then newsletter signup)
-- Newsletter: Substack (https://linthouse.substack.com). Signup forms post to https://linthouse.substack.com/api/v1/free?nojs=true in a new tab (the same address as Substack's own embed), with hidden first_url/current_url set to the page so Substack shows where each signup came from
+- Newsletter: Substack (https://linthouse.substack.com). Signup forms post to https://linthouse.substack.com/api/v1/free?nojs=true in the same tab (the same address as Substack's own embed; a new tab breaks in in-app browsers), with hidden first_url/current_url set to the page so Substack shows where each signup came from
 - publications.html: "All works" horizontal gallery first (one <article class="work"> per piece; arrows appear when they overflow), then all issues, newest first
 - hoarder-house.html: Vol. 1 publication page (cover, details, contents)
 - a-real-licking.html (fiction) and the-murderer.html (non-fiction): story pages (art, full text, author bio and portrait); copy one for future pieces. Each new piece also goes in: the home "Latest" cards, the publications gallery and JSON-LD, the Vol. 1 contents, JSON-LD and "From this issue" pieces, 404.html and sitemap.xml
 - about.html: about copy, "People" (editors), contact
 - submit.html: guidelines and submission form. The form posts to FormSubmit (formsubmit.co), which emails each submission and its attachment (10MB total) to linthousemag@gmail.com, then redirects back to submit.html?sent=1. The form action uses FormSubmit's random-string alias, not the raw address; _autoresponse sends submitters a confirmation (needs reCAPTCHA left on)
-- site.js: mobile menu toggle; newsletter signup opens Substack in a new tab and shows a short note on the page; submission form subject line, size check, redirect and thank-you message. Bump the ?v= number (now 9) on every page when changing it
+- site.js: mobile menu toggle; newsletter signup button shows "Signing up…" while Substack loads; submission form subject line, size check, redirect and thank-you message. Bump the ?v= number (now 10) on every page when changing it
 - styles.css: all styling, including light/dark mode via CSS variables. Bump its ?v= number (now 6) on every page when changing it
 - hero.jpg: hero background image
 - assets/: favicons, web manifest and full-size originals. Unused originals are listed in .gitignore, so they stay local and are not published

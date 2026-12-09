@@ -15,18 +15,18 @@ if (menuBtn) {
 }
 
 // Newsletter signup (Substack, linthouse.substack.com). The form posts to Substack's own
-// sign-up address in a new tab, so the visitor sees Substack's confirmation (or a "prove
-// you're human" check, if Substack asks for one). This page then shows a short note.
+// sign-up address in the same tab, and Substack shows its welcome page. (Posting into a new
+// tab breaks in some in-app browsers, which reopen the address without the form data: a 404.)
 document.querySelectorAll('.signup-form').forEach((form) => {
+  const btn = form.querySelector('button[type="submit"]');
   form.addEventListener('submit', () => {
-    // Wait a moment so the browser sends the form before it is replaced.
-    setTimeout(() => {
-      const msg = document.createElement('p');
-      msg.className = 'signup-done';
-      msg.setAttribute('role', 'status');
-      msg.textContent = 'Thanks! Substack has opened in a new tab to finish your signup. Check your inbox for a welcome email.';
-      form.replaceWith(msg);
-    }, 300);
+    btn.disabled = true;
+    btn.textContent = 'Signing up…';
+  });
+  // Coming back with the Back button: let the visitor sign up again.
+  window.addEventListener('pageshow', () => {
+    btn.disabled = false;
+    btn.textContent = 'Sign up';
   });
 });
 
