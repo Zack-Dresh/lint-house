@@ -14,30 +14,19 @@ if (menuBtn) {
   });
 }
 
-// Newsletter signup (Buttondown). Without JS the form opens Buttondown's page in a new tab.
-// With JS it posts into a hidden iframe instead, so the visitor stays on the page, and the
-// form is replaced by a "check your inbox" message. Buttondown sends the confirmation email.
-document.querySelectorAll('.signup-form').forEach((form, i) => {
-  const frame = document.createElement('iframe');
-  frame.name = `signup-frame-${i}`;
-  frame.title = 'Newsletter signup';
-  frame.hidden = true;
-  document.body.append(frame);
-
+// Newsletter signup (Substack, linthouse.substack.com). The form posts to Substack's own
+// sign-up address in a new tab, so the visitor sees Substack's confirmation (or a "prove
+// you're human" check, if Substack asks for one). This page then shows a short note.
+document.querySelectorAll('.signup-form').forEach((form) => {
   form.addEventListener('submit', () => {
-    form.target = frame.name;
-    const btn = form.querySelector('button[type="submit"]');
-    btn.disabled = true;
-    btn.textContent = 'Signing up…';
-    const done = () => {
+    // Wait a moment so the browser sends the form before it is replaced.
+    setTimeout(() => {
       const msg = document.createElement('p');
       msg.className = 'signup-done';
       msg.setAttribute('role', 'status');
-      msg.textContent = 'Thanks! Check your inbox for an email to confirm your signup.';
+      msg.textContent = 'Thanks! Substack has opened in a new tab to finish your signup. Check your inbox for a welcome email.';
       form.replaceWith(msg);
-    };
-    frame.addEventListener('load', done, { once: true });
-    setTimeout(() => { if (form.isConnected) done(); }, 8000); // in case the response is slow
+    }, 300);
   });
 });
 

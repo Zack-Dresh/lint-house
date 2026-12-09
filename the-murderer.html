@@ -20,8 +20,8 @@
 <link rel="shortcut icon" href="assets/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="assets/site.webmanifest">
-<link rel="stylesheet" href="styles.css?v=5">
-<script src="site.js?v=8" defer></script>
+<link rel="stylesheet" href="styles.css?v=6">
+<script src="site.js?v=9" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -149,14 +149,15 @@
 
       <div class="signup signup-compact" id="newsletter">
         <p class="signup-title">Get an email when Vol. 1 is out</p>
-        <form class="signup-form" action="https://buttondown.com/api/emails/embed-subscribe/linthouse" method="post" target="_blank">
+        <form class="signup-form" action="https://linthouse.substack.com/api/v1/free?nojs=true" method="post" target="_blank">
           <label class="visually-hidden" for="signup-story">Email address</label>
           <input id="signup-story" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
-          <input type="hidden" name="embed" value="1">
-          <input type="hidden" name="tag" value="website-story">
+          <input type="hidden" name="source" value="embed">
+          <input type="hidden" name="first_url" value="https://lint.house/the-murderer.html">
+          <input type="hidden" name="current_url" value="https://lint.house/the-murderer.html">
           <button class="btn" type="submit">Sign up</button>
         </form>
-        <p class="signup-note">We’ll also tell you when pre-orders open and when we publish new work. Unsubscribe anytime.</p>
+        <p class="signup-note">We’ll also tell you when pre-orders open and when we publish new work. Unsubscribe anytime. Sign-ups go through Substack (<a class="link" href="https://linthouse.substack.com/tos" target="_blank" rel="noopener">terms</a>, <a class="link" href="https://linthouse.substack.com/privacy" target="_blank" rel="noopener">privacy</a>).</p>
       </div>
     </div>
   </article>
