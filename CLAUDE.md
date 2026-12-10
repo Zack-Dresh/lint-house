@@ -13,7 +13,7 @@ Mobile-first, no build step, no dependencies.
 - about.html: about copy, "People" (editors), contact
 - submit.html: guidelines and submission form. The form posts to FormSubmit (formsubmit.co), which emails each submission and its attachment (10MB total) to linthousemag@gmail.com, then redirects back to submit.html?sent=1. The form action uses FormSubmit's random-string alias, not the raw address; _autoresponse sends submitters a confirmation (needs reCAPTCHA left on)
 - site.js: mobile menu toggle; newsletter signup button shows "Signing up…" while Substack loads; submission form subject line, size check, redirect and thank-you message; workshop sign-up subject line. Bump the ?v= number (now 11) on every page when changing it
-- styles.css: all styling, including light/dark mode via CSS variables. Bump its ?v= number (now 7) on every page when changing it
+- styles.css: all styling, including light/dark mode via CSS variables. Bump its ?v= number (now 8) on every page when changing it
 - hero.jpg: hero background image
 - assets/: favicons, web manifest and full-size originals. Unused originals are listed in .gitignore, so they stay local and are not published
 - assets/web/: resized, compressed JPEGs that the pages actually use. When adding an image, put a compressed copy here (about 1200px wide, around 80% JPEG quality) rather than linking the original
